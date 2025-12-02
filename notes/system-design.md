@@ -4,3 +4,4 @@
 - Load balancing, reverse proxies, and CDN caching
 - Horizontal partitioning, replication, and consistency trade-offs
 - Observability: structured logs, metrics, and tracing
+- Reviewed dead-letter queue retry backoff policies. (2025-12-02)

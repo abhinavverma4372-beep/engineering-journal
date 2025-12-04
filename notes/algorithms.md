@@ -5,3 +5,4 @@
 - Trees, tries, and graph traversals (BFS/DFS/Dijkstra)
 - Dynamic programming state transitions and memoization
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2025-12-04)
+- Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2025-12-04)

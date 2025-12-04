@@ -6,3 +6,4 @@
 - Observability: structured logs, metrics, and tracing
 - Reviewed dead-letter queue retry backoff policies. (2025-12-02)
 - Compared consistent hashing ring balancing with virtual nodes. (2025-12-02)
+- Added checklist for graceful shutdown and health-check draining. (2025-12-04)

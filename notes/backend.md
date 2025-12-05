@@ -6,3 +6,4 @@
 - Caching strategies, rate limiting, and background queues
 - Summarized connection pool sizing trade-offs under burst traffic. (2025-12-01)
 - Outlined token-bucket rate limiting with sliding window counters. (2025-12-04)
+- Reviewed composite index column ordering for range + equality predicates. (2025-12-05)

@@ -10,3 +10,4 @@
 - Documented optimistic UI updates with rollback on request failure. (2025-12-06)
 - Summarized code-splitting boundaries at route level. (2025-12-06)
 - Summarized code-splitting boundaries at route level. (2025-12-07)
+- Noted debouncing vs throttling for search input and scroll handlers. (2025-12-07)

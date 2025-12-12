@@ -17,3 +17,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2025-12-09)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2025-12-10)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2025-12-12)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2025-12-12)

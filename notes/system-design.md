@@ -12,3 +12,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2025-12-12)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-12)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-13)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2025-12-13)

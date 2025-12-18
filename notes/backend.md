@@ -17,3 +17,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2025-12-10)
 - Added notes on structured error envelopes and HTTP status mapping. (2025-12-10)
 - Reviewed composite index column ordering for range + equality predicates. (2025-12-12)
+- Documented idempotency key handling for retry-safe POST endpoints. (2025-12-18)

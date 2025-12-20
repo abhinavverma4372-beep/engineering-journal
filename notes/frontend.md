@@ -21,3 +21,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2025-12-15)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2025-12-15)
 - Summarized code-splitting boundaries at route level. (2025-12-16)
+- Noted debouncing vs throttling for search input and scroll handlers. (2025-12-20)

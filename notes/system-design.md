@@ -15,3 +15,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2025-12-13)
 - Compared consistent hashing ring balancing with virtual nodes. (2025-12-15)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-16)
+- Compared consistent hashing ring balancing with virtual nodes. (2025-12-20)

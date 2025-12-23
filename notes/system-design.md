@@ -18,3 +18,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2025-12-20)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-21)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-22)
+- Reviewed dead-letter queue retry backoff policies. (2025-12-23)

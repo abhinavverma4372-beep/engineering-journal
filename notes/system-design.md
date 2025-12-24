@@ -20,3 +20,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2025-12-22)
 - Reviewed dead-letter queue retry backoff policies. (2025-12-23)
 - Added checklist for graceful shutdown and health-check draining. (2025-12-24)
+- Documented write-through vs write-behind cache failure modes. (2025-12-24)

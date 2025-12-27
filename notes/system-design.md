@@ -22,3 +22,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2025-12-24)
 - Documented write-through vs write-behind cache failure modes. (2025-12-24)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2025-12-26)
+- Added checklist for graceful shutdown and health-check draining. (2025-12-27)

@@ -21,3 +21,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2025-12-23)
 - Reviewed composite index column ordering for range + equality predicates. (2025-12-24)
 - Summarized connection pool sizing trade-offs under burst traffic. (2025-12-26)
+- Documented idempotency key handling for retry-safe POST endpoints. (2025-12-29)

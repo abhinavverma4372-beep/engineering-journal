@@ -31,3 +31,4 @@
 - Noted heap-based k-way merge optimization for sorted streams. (2025-12-26)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2025-12-27)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2025-12-29)
+- Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2025-12-30)

@@ -35,3 +35,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2025-12-29)
 - Documented optimistic UI updates with rollback on request failure. (2025-12-30)
 - Documented optimistic UI updates with rollback on request failure. (2025-12-30)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2025-12-31)

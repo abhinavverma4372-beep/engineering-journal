@@ -25,3 +25,4 @@
 - Outlined token-bucket rate limiting with sliding window counters. (2026-01-01)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-01-04)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-01-05)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-01-05)

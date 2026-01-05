@@ -34,3 +34,4 @@
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2025-12-30)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2025-12-30)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-01-03)
+- Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-01-05)

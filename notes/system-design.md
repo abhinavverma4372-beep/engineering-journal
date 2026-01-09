@@ -30,3 +30,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-01-04)
 - Added checklist for graceful shutdown and health-check draining. (2026-01-05)
 - Reviewed dead-letter queue retry backoff policies. (2026-01-09)
+- Compared consistent hashing ring balancing with virtual nodes. (2026-01-09)

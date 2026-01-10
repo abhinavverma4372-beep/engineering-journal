@@ -45,3 +45,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-01-09)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-01-10)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-01-10)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-01-10)

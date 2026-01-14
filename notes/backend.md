@@ -30,3 +30,4 @@
 - Reviewed composite index column ordering for range + equality predicates. (2026-01-07)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-01-09)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-01-10)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-01-14)

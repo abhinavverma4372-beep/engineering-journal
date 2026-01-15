@@ -52,3 +52,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-01-14)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-01-15)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-01-15)
+- Summarized code-splitting boundaries at route level. (2026-01-15)

@@ -32,3 +32,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-01-10)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-01-14)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-01-14)
+- Summarized connection pool sizing trade-offs under burst traffic. (2026-01-15)

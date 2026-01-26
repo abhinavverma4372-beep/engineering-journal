@@ -51,3 +51,4 @@
 - Noted heap-based k-way merge optimization for sorted streams. (2026-01-20)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-01-22)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-01-24)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2026-01-26)

@@ -54,3 +54,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-01-30)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-01-30)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-02-01)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-02-02)

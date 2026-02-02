@@ -48,3 +48,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-01-30)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-02-01)
 - Reviewed composite index column ordering for range + equality predicates. (2026-02-01)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-02-02)

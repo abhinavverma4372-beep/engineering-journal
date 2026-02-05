@@ -55,3 +55,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-01-30)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-02-01)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-02-02)
+- Reviewed dead-letter queue retry backoff policies. (2026-02-05)

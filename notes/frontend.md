@@ -78,3 +78,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-02-05)
 - Documented optimistic UI updates with rollback on request failure. (2026-02-05)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-02-05)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-02-07)

@@ -55,3 +55,4 @@
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-02-06)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-02-07)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-02-07)
+- Documented idempotency key handling for retry-safe POST endpoints. (2026-02-08)

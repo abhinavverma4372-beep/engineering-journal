@@ -80,3 +80,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-02-05)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-02-07)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-02-07)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-02-09)

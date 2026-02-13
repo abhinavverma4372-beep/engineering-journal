@@ -63,3 +63,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-02-13)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-02-13)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-02-13)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-02-13)

@@ -59,3 +59,4 @@
 - Documented write-through vs write-behind cache failure modes. (2026-02-05)
 - Documented write-through vs write-behind cache failure modes. (2026-02-07)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-02-11)
+- Added checklist for graceful shutdown and health-check draining. (2026-02-21)

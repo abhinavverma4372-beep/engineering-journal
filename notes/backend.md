@@ -72,3 +72,4 @@
 - Outlined token-bucket rate limiting with sliding window counters. (2026-02-20)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-02-21)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-02-21)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-02-22)

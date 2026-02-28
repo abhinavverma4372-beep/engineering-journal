@@ -78,3 +78,4 @@
 - Outlined token-bucket rate limiting with sliding window counters. (2026-02-24)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-02-25)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-02-27)
+- Documented idempotency key handling for retry-safe POST endpoints. (2026-02-28)

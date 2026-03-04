@@ -79,3 +79,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-02-28)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-03-03)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-03)
+- Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-03-04)

@@ -108,3 +108,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-03-09)
 - Summarized code-splitting boundaries at route level. (2026-03-09)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-03-10)
+- Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-03-10)

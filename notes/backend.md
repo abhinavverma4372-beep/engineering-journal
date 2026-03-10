@@ -87,3 +87,4 @@
 - Reviewed composite index column ordering for range + equality predicates. (2026-03-08)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-03-09)
 - Reviewed composite index column ordering for range + equality predicates. (2026-03-09)
+- Reviewed composite index column ordering for range + equality predicates. (2026-03-10)

@@ -75,3 +75,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-03-08)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-03-09)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-03-09)
+- Reviewed dead-letter queue retry backoff policies. (2026-03-11)

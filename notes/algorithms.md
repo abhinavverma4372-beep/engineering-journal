@@ -84,3 +84,4 @@
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-03-05)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-07)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-10)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-03-14)

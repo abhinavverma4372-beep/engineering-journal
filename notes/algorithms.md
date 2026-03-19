@@ -87,3 +87,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-03-14)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-03-15)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-19)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-19)

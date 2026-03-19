@@ -99,3 +99,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-03-15)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-03-17)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-03-17)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-03-19)

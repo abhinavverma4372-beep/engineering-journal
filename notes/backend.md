@@ -101,3 +101,4 @@
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-03-17)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-03-19)
 - Reviewed composite index column ordering for range + equality predicates. (2026-03-20)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-03-21)

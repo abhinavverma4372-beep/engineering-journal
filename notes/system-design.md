@@ -91,3 +91,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-03-23)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-03-24)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-03-25)
+- Added checklist for graceful shutdown and health-check draining. (2026-03-26)

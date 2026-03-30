@@ -96,3 +96,4 @@
 - Documented write-through vs write-behind cache failure modes. (2026-03-27)
 - Documented write-through vs write-behind cache failure modes. (2026-03-27)
 - Reviewed dead-letter queue retry backoff policies. (2026-03-30)
+- Documented write-through vs write-behind cache failure modes. (2026-03-30)

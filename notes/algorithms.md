@@ -103,3 +103,4 @@
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-03-30)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-04-01)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-04-04)
+- Noted heap-based k-way merge optimization for sorted streams. (2026-04-04)

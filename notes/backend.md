@@ -113,3 +113,4 @@
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-04-03)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-04-06)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-04-06)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-04-09)

@@ -117,3 +117,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-04-10)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-04-10)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-04-10)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2026-04-10)

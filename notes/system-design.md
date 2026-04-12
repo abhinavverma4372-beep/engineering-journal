@@ -111,3 +111,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-04-08)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-04-10)
 - Reviewed dead-letter queue retry backoff policies. (2026-04-12)
+- Documented write-through vs write-behind cache failure modes. (2026-04-12)

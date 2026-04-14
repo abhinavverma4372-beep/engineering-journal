@@ -116,3 +116,4 @@
 - Outlined token-bucket rate limiting with sliding window counters. (2026-04-09)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-04-12)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-04-13)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-04-14)

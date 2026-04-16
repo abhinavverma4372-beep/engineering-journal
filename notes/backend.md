@@ -118,3 +118,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-04-13)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-04-14)
 - Reviewed composite index column ordering for range + equality predicates. (2026-04-16)
+- Reviewed composite index column ordering for range + equality predicates. (2026-04-16)

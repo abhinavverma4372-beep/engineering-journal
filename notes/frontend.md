@@ -153,3 +153,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-04-26)
 - Documented optimistic UI updates with rollback on request failure. (2026-04-26)
 - Summarized code-splitting boundaries at route level. (2026-04-28)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-04-28)

@@ -133,3 +133,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-04-26)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-04-29)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-04-30)
+- Reviewed composite index column ordering for range + equality predicates. (2026-05-03)

@@ -135,3 +135,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-05-03)
 - Added checklist for graceful shutdown and health-check draining. (2026-05-03)
 - Reviewed dead-letter queue retry backoff policies. (2026-05-04)
+- Reviewed dead-letter queue retry backoff policies. (2026-05-05)

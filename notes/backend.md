@@ -137,3 +137,4 @@
 - Reviewed composite index column ordering for range + equality predicates. (2026-05-03)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-05-03)
 - Reviewed composite index column ordering for range + equality predicates. (2026-05-05)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-05-06)

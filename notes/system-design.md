@@ -140,3 +140,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-05-06)
 - Added checklist for graceful shutdown and health-check draining. (2026-05-08)
 - Added checklist for graceful shutdown and health-check draining. (2026-05-09)
+- Reviewed dead-letter queue retry backoff policies. (2026-05-11)

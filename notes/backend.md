@@ -145,3 +145,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-05-12)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-05-12)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-05-14)
+- Summarized connection pool sizing trade-offs under burst traffic. (2026-05-14)

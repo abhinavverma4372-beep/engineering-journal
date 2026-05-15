@@ -142,3 +142,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-05-09)
 - Reviewed dead-letter queue retry backoff policies. (2026-05-11)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-05-12)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-05-15)

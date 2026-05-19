@@ -167,3 +167,4 @@
 - Documented optimistic UI updates with rollback on request failure. (2026-05-15)
 - Summarized code-splitting boundaries at route level. (2026-05-17)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-18)
+- Documented optimistic UI updates with rollback on request failure. (2026-05-19)

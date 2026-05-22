@@ -149,3 +149,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-05-21)
 - Reviewed dead-letter queue retry backoff policies. (2026-05-22)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-05-22)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-05-22)

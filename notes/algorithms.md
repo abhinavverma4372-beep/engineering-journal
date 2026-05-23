@@ -166,3 +166,4 @@
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-05-19)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-05-20)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-05-20)
+- Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-05-23)

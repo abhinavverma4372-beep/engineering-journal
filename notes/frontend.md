@@ -174,3 +174,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-22)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-22)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-22)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-05-23)

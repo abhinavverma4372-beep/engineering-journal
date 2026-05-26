@@ -170,3 +170,4 @@
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-05-23)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-05-25)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-05-25)
+- Noted heap-based k-way merge optimization for sorted streams. (2026-05-26)

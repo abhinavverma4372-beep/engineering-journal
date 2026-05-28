@@ -180,3 +180,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-25)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-05-26)
 - Summarized code-splitting boundaries at route level. (2026-05-28)
+- Documented optimistic UI updates with rollback on request failure. (2026-05-28)

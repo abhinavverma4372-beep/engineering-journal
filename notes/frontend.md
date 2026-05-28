@@ -182,3 +182,4 @@
 - Summarized code-splitting boundaries at route level. (2026-05-28)
 - Documented optimistic UI updates with rollback on request failure. (2026-05-28)
 - Summarized code-splitting boundaries at route level. (2026-05-28)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-05-28)

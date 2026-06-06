@@ -165,3 +165,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-06-05)
 - Documented write-through vs write-behind cache failure modes. (2026-06-05)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-06-06)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-06-06)

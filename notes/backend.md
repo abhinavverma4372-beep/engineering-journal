@@ -160,3 +160,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-06-06)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-06-08)
 - Reviewed composite index column ordering for range + equality predicates. (2026-06-10)
+- Reviewed composite index column ordering for range + equality predicates. (2026-06-10)

@@ -162,3 +162,4 @@
 - Reviewed composite index column ordering for range + equality predicates. (2026-06-10)
 - Reviewed composite index column ordering for range + equality predicates. (2026-06-10)
 - Reviewed composite index column ordering for range + equality predicates. (2026-06-12)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-06-14)

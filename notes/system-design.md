@@ -175,3 +175,4 @@
 - Documented write-through vs write-behind cache failure modes. (2026-06-14)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-06-15)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-06-16)
+- Documented write-through vs write-behind cache failure modes. (2026-06-18)

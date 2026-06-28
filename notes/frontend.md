@@ -205,3 +205,4 @@
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-06-25)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-06-25)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-06-28)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-06-28)

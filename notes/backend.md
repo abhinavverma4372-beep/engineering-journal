@@ -177,3 +177,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-06-24)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-06-29)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-06-29)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-06-29)

@@ -197,3 +197,4 @@
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-06-30)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-07-01)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-07-02)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-07-03)

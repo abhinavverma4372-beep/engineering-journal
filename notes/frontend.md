@@ -229,3 +229,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-07-21)
 - Documented optimistic UI updates with rollback on request failure. (2026-07-22)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-07-22)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-07-23)

@@ -231,3 +231,4 @@
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-07-27)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-07-28)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-07-29)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-07-30)

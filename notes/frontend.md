@@ -240,3 +240,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-07-29)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-07-30)
 - Documented optimistic UI updates with rollback on request failure. (2026-07-31)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-08-01)

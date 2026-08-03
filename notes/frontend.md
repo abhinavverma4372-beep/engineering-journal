@@ -242,3 +242,4 @@
 - Documented optimistic UI updates with rollback on request failure. (2026-07-31)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-08-01)
 - Summarized code-splitting boundaries at route level. (2026-08-03)
+- Summarized code-splitting boundaries at route level. (2026-08-03)

@@ -215,3 +215,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-08-04)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-08-04)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-08-05)
+- Reviewed dead-letter queue retry backoff policies. (2026-08-09)

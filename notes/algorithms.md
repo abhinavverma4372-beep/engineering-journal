@@ -243,3 +243,4 @@
 - Noted heap-based k-way merge optimization for sorted streams. (2026-08-08)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-08-09)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-08-09)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-08-10)

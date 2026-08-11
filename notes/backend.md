@@ -230,3 +230,4 @@
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-08-09)
 - Reviewed composite index column ordering for range + equality predicates. (2026-08-09)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-08-11)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-08-11)

@@ -255,3 +255,4 @@
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-08-09)
 - Documented optimistic UI updates with rollback on request failure. (2026-08-10)
 - Summarized code-splitting boundaries at route level. (2026-08-11)
+- Noted debouncing vs throttling for search input and scroll handlers. (2026-08-12)

@@ -247,3 +247,4 @@
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-08-11)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-08-11)
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-08-12)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-08-12)

@@ -257,3 +257,4 @@
 - Summarized code-splitting boundaries at route level. (2026-08-11)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-08-12)
 - Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-08-13)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-08-13)

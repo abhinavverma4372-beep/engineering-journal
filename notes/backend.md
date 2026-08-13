@@ -232,3 +232,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-08-11)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-08-11)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-08-12)
+- Summarized connection pool sizing trade-offs under burst traffic. (2026-08-13)

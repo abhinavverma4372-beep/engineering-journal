@@ -239,3 +239,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-08-18)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-08-19)
 - Reviewed composite index column ordering for range + equality predicates. (2026-08-20)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-08-21)

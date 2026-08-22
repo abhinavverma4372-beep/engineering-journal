@@ -229,3 +229,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-08-17)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-08-20)
 - Documented write-through vs write-behind cache failure modes. (2026-08-22)
+- Documented write-through vs write-behind cache failure modes. (2026-08-22)

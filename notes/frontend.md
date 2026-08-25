@@ -271,3 +271,4 @@
 - Documented optimistic UI updates with rollback on request failure. (2026-08-23)
 - Documented optimistic UI updates with rollback on request failure. (2026-08-23)
 - Documented optimistic UI updates with rollback on request failure. (2026-08-24)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-08-25)

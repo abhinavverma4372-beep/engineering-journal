@@ -247,3 +247,4 @@
 - Reviewed composite index column ordering for range + equality predicates. (2026-08-23)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-08-27)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-08-27)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-08-27)

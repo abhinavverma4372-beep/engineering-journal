@@ -277,3 +277,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-08-28)
 - Documented optimistic UI updates with rollback on request failure. (2026-08-28)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-08-29)
+- Reviewed CSS grid auto-fit vs auto-fill responsive card layouts. (2026-08-29)

@@ -236,3 +236,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-08-25)
 - Documented write-through vs write-behind cache failure modes. (2026-08-25)
 - Documented write-through vs write-behind cache failure modes. (2026-08-27)
+- Added checklist for graceful shutdown and health-check draining. (2026-08-30)

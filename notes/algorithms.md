@@ -274,3 +274,4 @@
 - Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-08-29)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-08-30)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-08-31)
+- Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-09-02)

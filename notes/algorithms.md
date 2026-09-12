@@ -286,3 +286,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-09)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-10)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-12)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-12)

@@ -264,3 +264,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-09-10)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-09-10)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-09-14)
+- Reviewed composite index column ordering for range + equality predicates. (2026-09-14)

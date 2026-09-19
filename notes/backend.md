@@ -269,3 +269,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-09-15)
 - Reviewed composite index column ordering for range + equality predicates. (2026-09-15)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-09-18)
+- Added notes on structured error envelopes and HTTP status mapping. (2026-09-19)

@@ -294,3 +294,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-09-14)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-09-14)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-09-17)
+- Summarized code-splitting boundaries at route level. (2026-09-19)

@@ -263,3 +263,4 @@
 - Documented write-through vs write-behind cache failure modes. (2026-09-19)
 - Documented write-through vs write-behind cache failure modes. (2026-09-19)
 - Documented write-through vs write-behind cache failure modes. (2026-09-20)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-09-21)

@@ -293,3 +293,4 @@
 - Noted heap-based k-way merge optimization for sorted streams. (2026-09-19)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-20)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-23)
+- Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-24)

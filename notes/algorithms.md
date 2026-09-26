@@ -295,3 +295,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-23)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-24)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-24)
+- Compared bottom-up tabulation vs top-down memoization on knapsack variants. (2026-09-26)

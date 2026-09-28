@@ -271,3 +271,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-09-25)
 - Reviewed dead-letter queue retry backoff policies. (2026-09-27)
 - Added checklist for graceful shutdown and health-check draining. (2026-09-27)
+- Documented write-through vs write-behind cache failure modes. (2026-09-28)

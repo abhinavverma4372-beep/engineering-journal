@@ -307,3 +307,4 @@
 - Documented optimistic UI updates with rollback on request failure. (2026-09-29)
 - Documented optimistic UI updates with rollback on request failure. (2026-09-29)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-09-30)
+- Documented optimistic UI updates with rollback on request failure. (2026-09-30)

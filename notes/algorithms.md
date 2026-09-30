@@ -299,3 +299,4 @@
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-27)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-09-29)
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-30)
+- Noted heap-based k-way merge optimization for sorted streams. (2026-09-30)

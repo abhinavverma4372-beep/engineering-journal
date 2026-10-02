@@ -301,3 +301,4 @@
 - Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-09-30)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-09-30)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-10-02)
+- Noted heap-based k-way merge optimization for sorted streams. (2026-10-02)

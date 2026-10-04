@@ -314,3 +314,4 @@
 - Summarized code-splitting boundaries at route level. (2026-10-02)
 - Summarized code-splitting boundaries at route level. (2026-10-03)
 - Summarized code-splitting boundaries at route level. (2026-10-04)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-10-04)

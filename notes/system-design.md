@@ -280,3 +280,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-10-02)
 - Reviewed dead-letter queue retry backoff policies. (2026-10-02)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-10-03)
+- Compared consistent hashing ring balancing with virtual nodes. (2026-10-04)

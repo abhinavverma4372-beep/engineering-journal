@@ -284,3 +284,4 @@
 - Documented write-through vs write-behind cache failure modes. (2026-10-04)
 - Added checklist for graceful shutdown and health-check draining. (2026-10-05)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-10-05)
+- Documented write-through vs write-behind cache failure modes. (2026-10-06)

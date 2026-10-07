@@ -304,3 +304,4 @@
 - Noted heap-based k-way merge optimization for sorted streams. (2026-10-02)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-10-03)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-10-05)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2026-10-07)

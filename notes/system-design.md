@@ -286,3 +286,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-10-05)
 - Documented write-through vs write-behind cache failure modes. (2026-10-06)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-10-07)
+- Reviewed dead-letter queue retry backoff policies. (2026-10-07)

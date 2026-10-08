@@ -282,3 +282,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-10-03)
 - Reviewed composite index column ordering for range + equality predicates. (2026-10-07)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-10-08)
+- Reviewed composite index column ordering for range + equality predicates. (2026-10-08)

@@ -301,3 +301,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-10-23)
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-10-24)
 - Added checklist for graceful shutdown and health-check draining. (2026-10-27)
+- Documented write-through vs write-behind cache failure modes. (2026-10-27)

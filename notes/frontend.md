@@ -346,3 +346,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-10-30)
 - Summarized code-splitting boundaries at route level. (2026-10-30)
 - Documented optimistic UI updates with rollback on request failure. (2026-10-31)
+- Summarized code-splitting boundaries at route level. (2026-10-31)

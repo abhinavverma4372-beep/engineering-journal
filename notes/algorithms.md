@@ -324,3 +324,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-10-29)
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-10-30)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-10-30)
+- Reviewed amortized time complexity for dynamic arrays and union-find path compression. (2026-11-01)

@@ -310,3 +310,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-10-30)
 - Documented write-through vs write-behind cache failure modes. (2026-10-31)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-11-02)
+- Reviewed dead-letter queue retry backoff policies. (2026-11-03)

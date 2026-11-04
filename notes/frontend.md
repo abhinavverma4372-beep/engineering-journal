@@ -349,3 +349,4 @@
 - Summarized code-splitting boundaries at route level. (2026-10-31)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-10-31)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-11-01)
+- Documented optimistic UI updates with rollback on request failure. (2026-11-04)

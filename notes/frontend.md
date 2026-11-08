@@ -356,3 +356,4 @@
 - Summarized code-splitting boundaries at route level. (2026-11-07)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-11-08)
 - Documented optimistic UI updates with rollback on request failure. (2026-11-08)
+- Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-11-08)

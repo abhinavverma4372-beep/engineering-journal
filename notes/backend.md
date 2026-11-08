@@ -313,3 +313,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-11-05)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-11-06)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-11-07)
+- Reviewed composite index column ordering for range + equality predicates. (2026-11-08)

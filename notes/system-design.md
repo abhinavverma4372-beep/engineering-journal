@@ -316,3 +316,4 @@
 - Added checklist for graceful shutdown and health-check draining. (2026-11-05)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-11-06)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-11-06)
+- Outlined read-replica lag mitigation for read-your-writes consistency. (2026-11-08)

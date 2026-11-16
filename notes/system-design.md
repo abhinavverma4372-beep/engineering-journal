@@ -324,3 +324,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-11-12)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-11-12)
 - Documented write-through vs write-behind cache failure modes. (2026-11-14)
+- Added checklist for graceful shutdown and health-check draining. (2026-11-16)

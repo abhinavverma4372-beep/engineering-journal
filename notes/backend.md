@@ -319,3 +319,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-11-14)
 - Reviewed composite index column ordering for range + equality predicates. (2026-11-15)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-11-16)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-11-19)

@@ -324,3 +324,4 @@
 - Outlined token-bucket rate limiting with sliding window counters. (2026-11-21)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-11-22)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-11-22)
+- Outlined token-bucket rate limiting with sliding window counters. (2026-11-24)

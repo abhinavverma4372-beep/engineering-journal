@@ -326,3 +326,4 @@
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-11-22)
 - Outlined token-bucket rate limiting with sliding window counters. (2026-11-24)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-11-25)
+- Reviewed composite index column ordering for range + equality predicates. (2026-11-27)

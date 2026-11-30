@@ -345,3 +345,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-11-26)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-11-29)
 - Noted heap-based k-way merge optimization for sorted streams. (2026-11-29)
+- Practiced topological sort with Kahn's algorithm and cycle detection. (2026-11-30)

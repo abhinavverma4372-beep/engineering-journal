@@ -334,3 +334,4 @@
 - Added notes on structured error envelopes and HTTP status mapping. (2026-11-30)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-12-03)
 - Added notes on structured error envelopes and HTTP status mapping. (2026-12-05)
+- Summarized connection pool sizing trade-offs under burst traffic. (2026-12-05)

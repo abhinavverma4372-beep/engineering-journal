@@ -342,3 +342,4 @@
 - Compared consistent hashing ring balancing with virtual nodes. (2026-12-04)
 - Compared consistent hashing ring balancing with virtual nodes. (2026-12-04)
 - Reviewed dead-letter queue retry backoff policies. (2026-12-04)
+- Added checklist for graceful shutdown and health-check draining. (2026-12-06)

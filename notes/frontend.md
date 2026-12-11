@@ -381,3 +381,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-12-06)
 - Noted debouncing vs throttling for search input and scroll handlers. (2026-12-07)
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-12-10)
+- Summarized asset lazy-loading and route-level code splitting. (2026-12-11)

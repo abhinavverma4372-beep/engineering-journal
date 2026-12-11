@@ -348,3 +348,4 @@
 - Outlined read-replica lag mitigation for read-your-writes consistency. (2026-12-09)
 - Reviewed dead-letter queue retry backoff policies. (2026-12-09)
 - Reviewed dead-letter queue retry backoff policies. (2026-12-10)
+- Outlined health check probes (liveness vs readiness separation). (2026-12-11)

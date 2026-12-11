@@ -337,3 +337,4 @@
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-12-05)
 - Documented idempotency key handling for retry-safe POST endpoints. (2026-12-06)
 - Summarized connection pool sizing trade-offs under burst traffic. (2026-12-07)
+- Noted cursor-based pagination vs offset pagination performance. (2026-12-11)

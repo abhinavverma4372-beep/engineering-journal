@@ -360,3 +360,4 @@
 - Traced binary search boundary invariants (`left <= right` vs `left < right`). (2026-12-09)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-12-10)
 - Practiced topological sort with Kahn's algorithm and cycle detection. (2026-12-10)
+- Reviewed time/space trade-offs for BFS vs Dijkstra on weighted graphs. (2026-12-12)

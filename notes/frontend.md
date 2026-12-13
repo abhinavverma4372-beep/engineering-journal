@@ -383,3 +383,4 @@
 - Checked focus-trap behavior and ARIA roles for modal dialogs. (2026-12-10)
 - Summarized asset lazy-loading and route-level code splitting. (2026-12-11)
 - Documented optimistic update rollback on failed mutations. (2026-12-11)
+- Summarized asset lazy-loading and route-level code splitting. (2026-12-13)

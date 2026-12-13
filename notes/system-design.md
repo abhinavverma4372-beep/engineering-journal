@@ -350,3 +350,4 @@
 - Reviewed dead-letter queue retry backoff policies. (2026-12-10)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-11)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-11)
+- Documented circuit-breaker thresholds for upstream timeouts. (2026-12-13)

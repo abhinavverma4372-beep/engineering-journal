@@ -354,3 +354,4 @@
 - Noted distributed lock lease expiry and fencing token safeguards. (2026-12-14)
 - Reviewed consistent hashing node rebalancing behavior. (2026-12-14)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-15)
+- Outlined health check probes (liveness vs readiness separation). (2026-12-15)

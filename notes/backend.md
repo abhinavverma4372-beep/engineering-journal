@@ -340,3 +340,4 @@
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-11)
 - Summarized idempotent webhook processing with deduplication keys. (2026-12-11)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-13)
+- Noted cursor-based pagination vs offset pagination performance. (2026-12-15)

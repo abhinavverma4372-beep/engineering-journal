@@ -355,3 +355,4 @@
 - Reviewed consistent hashing node rebalancing behavior. (2026-12-14)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-15)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-15)
+- Documented circuit-breaker thresholds for upstream timeouts. (2026-12-15)

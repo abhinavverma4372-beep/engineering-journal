@@ -390,3 +390,4 @@
 - Noted memoization boundaries to prevent unnecessary child re-renders. (2026-12-14)
 - Documented optimistic update rollback on failed mutations. (2026-12-14)
 - Documented optimistic update rollback on failed mutations. (2026-12-15)
+- Summarized asset lazy-loading and route-level code splitting. (2026-12-16)

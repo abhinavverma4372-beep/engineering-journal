@@ -357,3 +357,4 @@
 - Outlined health check probes (liveness vs readiness separation). (2026-12-15)
 - Documented circuit-breaker thresholds for upstream timeouts. (2026-12-15)
 - Noted distributed lock lease expiry and fencing token safeguards. (2026-12-16)
+- Noted distributed lock lease expiry and fencing token safeguards. (2026-12-16)

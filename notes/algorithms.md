@@ -365,3 +365,4 @@
 - Documented binary search on answer predicates and boundary checks. (2026-12-15)
 - Documented binary search on answer predicates and boundary checks. (2026-12-15)
 - Compared iterative vs recursive DFS memory footprints. (2026-12-17)
+- Noted prefix-sum + hashmap patterns for subarray sum problems. (2026-12-17)

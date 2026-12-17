@@ -343,3 +343,4 @@
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-15)
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-15)
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-17)
+- Documented structured validation responses for malformed payloads. (2026-12-17)

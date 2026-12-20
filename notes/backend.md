@@ -345,3 +345,4 @@
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-17)
 - Documented structured validation responses for malformed payloads. (2026-12-17)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-18)
+- Reviewed connection pool limits and idle timeout settings. (2026-12-20)

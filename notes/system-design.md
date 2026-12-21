@@ -363,3 +363,4 @@
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-19)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-19)
 - Documented circuit-breaker thresholds for upstream timeouts. (2026-12-20)
+- Outlined health check probes (liveness vs readiness separation). (2026-12-21)

@@ -396,3 +396,4 @@
 - Noted memoization boundaries to prevent unnecessary child re-renders. (2026-12-18)
 - Summarized asset lazy-loading and route-level code splitting. (2026-12-20)
 - Checked CSS custom property theming tokens for dark surfaces. (2026-12-21)
+- Noted memoization boundaries to prevent unnecessary child re-renders. (2026-12-21)

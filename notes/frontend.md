@@ -401,3 +401,4 @@
 - Summarized asset lazy-loading and route-level code splitting. (2026-12-22)
 - Summarized asset lazy-loading and route-level code splitting. (2026-12-23)
 - Documented optimistic update rollback on failed mutations. (2026-12-23)
+- Documented optimistic update rollback on failed mutations. (2026-12-23)

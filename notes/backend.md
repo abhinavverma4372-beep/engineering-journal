@@ -348,3 +348,4 @@
 - Reviewed connection pool limits and idle timeout settings. (2026-12-20)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-20)
 - Summarized idempotent webhook processing with deduplication keys. (2026-12-22)
+- Noted cursor-based pagination vs offset pagination performance. (2026-12-23)

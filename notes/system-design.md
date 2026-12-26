@@ -367,3 +367,4 @@
 - Documented circuit-breaker thresholds for upstream timeouts. (2026-12-23)
 - Noted distributed lock lease expiry and fencing token safeguards. (2026-12-25)
 - Documented circuit-breaker thresholds for upstream timeouts. (2026-12-25)
+- Noted distributed lock lease expiry and fencing token safeguards. (2026-12-26)

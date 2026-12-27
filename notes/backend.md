@@ -351,3 +351,4 @@
 - Noted cursor-based pagination vs offset pagination performance. (2026-12-23)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-24)
 - Checked JWT refresh rotation and short-lived access token patterns. (2026-12-25)
+- Summarized idempotent webhook processing with deduplication keys. (2026-12-27)

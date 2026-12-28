@@ -371,3 +371,4 @@
 - Documented binary search on answer predicates and boundary checks. (2026-12-23)
 - Documented binary search on answer predicates and boundary checks. (2026-12-24)
 - Noted prefix-sum + hashmap patterns for subarray sum problems. (2026-12-27)
+- Practiced monotonic stack patterns for next-greater-element queries. (2026-12-28)

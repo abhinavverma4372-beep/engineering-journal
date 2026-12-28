@@ -372,3 +372,4 @@
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-26)
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-28)
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-28)
+- Noted distributed lock lease expiry and fencing token safeguards. (2026-12-28)

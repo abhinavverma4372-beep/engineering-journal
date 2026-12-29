@@ -376,3 +376,4 @@
 - Reviewed time/space trade-offs for BFS vs Dijkstra on weighted graphs. (2026-12-29)
 - Compared iterative vs recursive DFS memory footprints. (2026-12-29)
 - Compared iterative vs recursive DFS memory footprints. (2026-12-29)
+- Compared iterative vs recursive DFS memory footprints. (2026-12-29)

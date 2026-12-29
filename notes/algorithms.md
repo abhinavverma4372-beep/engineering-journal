@@ -374,3 +374,4 @@
 - Practiced monotonic stack patterns for next-greater-element queries. (2026-12-28)
 - Compared iterative vs recursive DFS memory footprints. (2026-12-28)
 - Reviewed time/space trade-offs for BFS vs Dijkstra on weighted graphs. (2026-12-29)
+- Compared iterative vs recursive DFS memory footprints. (2026-12-29)

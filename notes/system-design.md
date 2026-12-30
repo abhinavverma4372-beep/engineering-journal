@@ -376,3 +376,4 @@
 - Outlined health check probes (liveness vs readiness separation). (2026-12-29)
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-29)
 - Reviewed consistent hashing node rebalancing behavior. (2026-12-30)
+- Documented circuit-breaker thresholds for upstream timeouts. (2026-12-30)

@@ -375,3 +375,4 @@
 - Noted distributed lock lease expiry and fencing token safeguards. (2026-12-28)
 - Outlined health check probes (liveness vs readiness separation). (2026-12-29)
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-29)
+- Reviewed consistent hashing node rebalancing behavior. (2026-12-30)

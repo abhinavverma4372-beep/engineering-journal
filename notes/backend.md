@@ -357,3 +357,4 @@
 - Reviewed connection pool limits and idle timeout settings. (2026-12-29)
 - Documented structured validation responses for malformed payloads. (2026-12-30)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-30)
+- Documented structured validation responses for malformed payloads. (2026-12-31)

@@ -411,3 +411,4 @@
 - Checked CSS custom property theming tokens for dark surfaces. (2026-12-30)
 - Summarized asset lazy-loading and route-level code splitting. (2026-12-31)
 - Checked CSS custom property theming tokens for dark surfaces. (2026-12-31)
+- Reviewed accessible focus management for keyboard-only navigation. (2027-01-01)

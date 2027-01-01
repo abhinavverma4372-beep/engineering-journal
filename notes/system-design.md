@@ -377,3 +377,4 @@
 - Compared fan-out-on-write vs fan-out-on-read feed architectures. (2026-12-29)
 - Reviewed consistent hashing node rebalancing behavior. (2026-12-30)
 - Documented circuit-breaker thresholds for upstream timeouts. (2026-12-30)
+- Compared fan-out-on-write vs fan-out-on-read feed architectures. (2027-01-01)

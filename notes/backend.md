@@ -358,3 +358,4 @@
 - Documented structured validation responses for malformed payloads. (2026-12-30)
 - Reviewed connection pool limits and idle timeout settings. (2026-12-30)
 - Documented structured validation responses for malformed payloads. (2026-12-31)
+- Summarized idempotent webhook processing with deduplication keys. (2027-01-02)

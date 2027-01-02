@@ -360,3 +360,4 @@
 - Documented structured validation responses for malformed payloads. (2026-12-31)
 - Summarized idempotent webhook processing with deduplication keys. (2027-01-02)
 - Noted cursor-based pagination vs offset pagination performance. (2027-01-02)
+- Reviewed connection pool limits and idle timeout settings. (2027-01-02)
